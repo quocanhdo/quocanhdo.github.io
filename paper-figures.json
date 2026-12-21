@@ -1,0 +1,163 @@
+{
+  "friendship": {
+    "image": "assets/paper-figures/friendship-with-notes.webp",
+    "label": "Figure 4",
+    "caption": "Friendship effects by initial political opinion gap.",
+    "page": 38,
+    "source_name": "friendship-networks.pdf",
+    "width": 1440,
+    "height": 828
+  },
+  "dreyfus": {
+    "image": "assets/paper-figures/dreyfus-with-notes.webp",
+    "label": "Figure 1",
+    "caption": "Stock returns of Jewish-connected firms during the Dreyfus Affair.",
+    "page": 17,
+    "source_name": "dreyfus-draft.pdf",
+    "width": 1470,
+    "height": 1041
+  },
+  "capital-cities": {
+    "image": "assets/paper-figures/capital-cities.webp",
+    "label": "Figure 3",
+    "caption": "Capital isolation and governance in autocracies and established democracies.",
+    "page": 29,
+    "source_name": "capital-cities.pdf",
+    "width": 988,
+    "height": 450
+  },
+  "mandarins": {
+    "image": "assets/paper-figures/mandarins-with-notes.webp",
+    "label": "Figure 1",
+    "caption": "Hometown infrastructure before and after native officials’ promotions.",
+    "page": 16,
+    "source_name": "mandarins.pdf",
+    "width": 1125,
+    "height": 891
+  },
+  "isolated-capitals": {
+    "image": "assets/paper-figures/isolated-capitals-with-notes.webp",
+    "label": "Figure 1",
+    "caption": "Capital isolation and corruption across US states.",
+    "page": 2,
+    "source_name": "isolated-capitals.pdf",
+    "width": 1026,
+    "height": 717
+  },
+  "altruism": {
+    "image": "assets/paper-figures/altruism-table-ii.png",
+    "label": "Table II",
+    "caption": "Decision makers’ actions in dictator and helping games by social distance.",
+    "page": 16,
+    "source_name": "networks-reciprocity.pdf",
+    "width": 909,
+    "height": 975
+  },
+  "instability": {
+    "image": "assets/paper-figures/instability-with-notes.webp",
+    "label": "Figure 2",
+    "caption": "The U-shaped relationship between corruption and incumbent tenure.",
+    "page": 44,
+    "source_name": "instability-corruption.pdf",
+    "width": 1512,
+    "height": 2067
+  },
+  "commerce": {
+    "image": "assets/paper-figures/commerce-figure-1.webp",
+    "label": "Figure 1",
+    "caption": "The distribution of ethnic Chinese population shares across Java’s districts in 1930.",
+    "page": 42,
+    "source_name": "communities-commerce.pdf",
+    "width": 1380,
+    "height": 936
+  },
+  "power": {
+    "image": "assets/paper-figures/power-with-notes.webp",
+    "label": "Figure 1",
+    "caption": "Connected firms’ market reaction around close congressional elections.",
+    "page": 17,
+    "source_name": "power-scrutiny-2023.pdf",
+    "width": 1428,
+    "height": 780
+  },
+  "astrology": {
+    "image": "assets/paper-figures/astrology-figure-2-september-2026.webp",
+    "label": "Figure 2",
+    "caption": "Auspiciousness’s role relative to systemic surplus over time by region.",
+    "page": 18,
+    "source_name": "astrology-matrimony.pdf",
+    "width": 1434,
+    "height": 732
+  },
+  "gender": {
+    "image": "assets/paper-figures/gender-with-notes.webp",
+    "label": "Figure 2",
+    "caption": "Inherited gender norms across countries and birth cohorts.",
+    "page": 35,
+    "source_name": "Gender_norms_and_GGP_Oct2025.pdf",
+    "width": 1263,
+    "height": 885
+  },
+  "handcuffing": {
+    "image": "assets/paper-figures/handcuffing-with-notes.webp",
+    "label": "Figure 3",
+    "caption": "Oil firms’ profitability around the anticorruption campaign.",
+    "page": 19,
+    "source_name": "manuscript.pdf",
+    "width": 1395,
+    "height": 1992
+  },
+  "emperors": {
+    "image": "assets/paper-figures/emperors.webp",
+    "label": "Figure 5",
+    "caption": "Geographic variation in first colonial administrators’ personality.",
+    "page": 22,
+    "source_name": "emperors.pdf",
+    "width": 1195,
+    "height": 1003
+  },
+  "directors": {
+    "image": "assets/paper-figures/directors-with-notes.webp",
+    "label": "Figure 1.A · 2012 draft",
+    "caption": "Connected firms’ returns around close gubernatorial elections.",
+    "page": 31,
+    "source_name": "directors-2012.pdf",
+    "width": 1458,
+    "height": 999
+  },
+  "spatial": {
+    "image": "assets/paper-figures/spatial-with-notes.webp",
+    "label": "Figure 1",
+    "caption": "Distributions of the global and local spatial concentration indices.",
+    "page": 30,
+    "source_name": "spatial-concentration.pdf",
+    "width": 939,
+    "height": 648
+  },
+  "inequality": {
+    "image": "assets/paper-figures/inequality.webp",
+    "label": "Figure 1",
+    "caption": "Population size and income inequality across countries.",
+    "page": 49,
+    "source_name": "inequality-population.pdf",
+    "width": 1165,
+    "height": 775
+  },
+  "trade": {
+    "image": "assets/paper-figures/trade.webp",
+    "label": "Figure 1",
+    "caption": "Bilateral exports and exporter corruption.",
+    "page": 30,
+    "source_name": "corruption-trade.pdf",
+    "width": 1160,
+    "height": 710
+  },
+  "friends": {
+    "image": "assets/paper-figures/friends.jpg",
+    "label": "Giotto · The Kiss of Judas",
+    "caption": "c. 1304–1306 · Scrovegni Chapel, Padua.",
+    "width": 1000,
+    "height": 980,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._31_Scenes_from_the_Life_of_Christ_-_15._The_Arrest_of_Christ_(Kiss_of_Judas)_-_WGA09216.jpg"
+  }
+}

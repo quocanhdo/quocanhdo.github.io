@@ -1,0 +1,1071 @@
+{
+  "papers": [
+    {
+      "id": "friendship",
+      "title": "Friendship Networks and Political Opinions",
+      "authors": "Yann Algan, Nicolò Dalvit, Alexis Le Chapelain, and Yves Zenou",
+      "year": "2026",
+      "group": "Publications",
+      "journal": "American Economic Review, 116(6), 2202–2241",
+      "links": [
+        [
+          "Published version",
+          "https://www.aeaweb.org/articles?id=10.1257/aer.20231344"
+        ],
+        [
+          "Paper · April 2026",
+          "files/friendship-networks.pdf"
+        ],
+        [
+          "CEPR",
+          "https://cepr.org/publications/dp13771"
+        ],
+        [
+          "IZA",
+          "https://docs.iza.org/dp14005.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "Social networks · Political economy",
+      "abstract": "We examine how social interactions and friendships shape students' political opinions in a natural experiment at Sciences Po, a leading French university specializing in social and political sciences. The quasi-random assignment of students into short-term integration groups before their academic curriculum reduces political opinion gaps and fosters friendship formation. Using same-group membership as an instrumental variable for friendship, we find that friendship reduces opinion differences by 44 percent of the mean opinion gap. Our evidence supports a homophily-enforced mechanism: Friendships form among initially politically similar students, leading them to join political associations together, reinforcing their similarity.",
+      "media": [
+        [
+          "CEPR podcast",
+          "https://cepr.org/multimedia/do-friendships-change-our-political-opinions"
+        ]
+      ]
+    },
+    {
+      "id": "dreyfus",
+      "title": "J’Accuse! Antisemitism and Financial Markets in the Time of the Dreyfus Affair",
+      "authors": "Roberto Galbiati, Benjamin Marx, and Miguel Ortiz Serrano",
+      "year": "2024",
+      "group": "Publications",
+      "journal": "Journal of Financial Economics, 154, 103809",
+      "links": [
+        [
+          "Published article",
+          "https://doi.org/10.1016/j.jfineco.2024.103809"
+        ],
+        [
+          "Working paper · October 2023",
+          "files/dreyfus-draft.pdf"
+        ],
+        [
+          "CEPR",
+          "https://cepr.org/publications/dp14826"
+        ]
+      ],
+      "summary": "",
+      "topic": "Economic history · Discrimination",
+      "abstract": "We study the stock market performance of firms with Jewish board members during the “Dreyfus Affair” in 19th century France. In a context of widespread latent antisemitism, initial accusations made against the Jewish officer Alfred Dreyfus led to short-lived abnormal negative returns for Jewish-connected firms. However, investors betting on these firms earned higher returns during the period corresponding to Dreyfus’ rehabilitation, starting with the publication of the famous op-ed J’Accuse! in 1898. Our conceptual framework illustrates how diminishing antisemitic biases among investors might plausibly explain these effects. Our paper provides novel insights on how antisemitism can increase and decrease over short periods of time at the highest socio-economic levels in response to certain events, which in turn can affect firm value in financial markets.",
+      "media": []
+    },
+    {
+      "id": "capital-cities",
+      "title": "Capital Cities, Conflict, and Misgovernance",
+      "authors": "Filipe R. Campante and Bernardo Guimaraes",
+      "year": "2019",
+      "group": "Publications",
+      "journal": "American Economic Journal: Applied Economics, 11(3), 298–337",
+      "links": [
+        [
+          "Published article",
+          "https://www.aeaweb.org/articles?id=10.1257/app.20170111"
+        ],
+        [
+          "Working paper",
+          "files/capital-cities.pdf"
+        ],
+        [
+          "Appendix",
+          "files/capital-cities-appendix.pdf"
+        ],
+        [
+          "NBER",
+          "https://www.nber.org/papers/w19028"
+        ]
+      ],
+      "summary": "",
+      "topic": "Political economy · Development",
+      "abstract": "We investigate the links between capital cities, conflict, and the quality of governance, starting from the assumption that incumbent elites are constrained by the threat of insurrection, and that the latter is rendered less effective by distance from the seat of political power. We show evidence that (i) conflict is more likely to emerge (and dislodge incumbents) closer to the capital, and (ii) isolated capitals are associated with misgovernance. The results hold only for relatively non-democratic countries, and for intrastate conflicts over government (as opposed to territory) – exactly the cases where our central assumption should apply.",
+      "media": [
+        [
+          "New York Times",
+          "http://www.nytimes.com/2014/09/10/opinion/moving-argentinas-capital-from-buenos-aires-could-make-things-worse.html?_r=1"
+        ],
+        [
+          "Washington Post (Wonkblog)",
+          "http://www.washingtonpost.com/blogs/wonkblog/wp/2013/05/16/why-are-some-capital-cities-more-corrupt-blame-geography/"
+        ],
+        [
+          "Foreign Policy",
+          "http://ideas.foreignpolicy.com/posts/2013/05/13/naypyidaw_on_hudson_us_states_with_isolated_capitals_are_more_corrupt"
+        ],
+        [
+          "Marginal Revolution",
+          "http://marginalrevolution.com/marginalrevolution/2012/08/are-isolated-capital-cities-worse.html"
+        ],
+        [
+          "O Globo",
+          "http://oglobo.globo.com/pais/capitais-distantes-colaboram-com-corrupcao-aponta-estudo-8495155"
+        ]
+      ]
+    },
+    {
+      "id": "mandarins",
+      "title": "One Mandarin Benefits the Whole Clan: Hometown Favoritism in an Authoritarian Regime",
+      "authors": "Kieu-Trang Nguyen and Anh N. Tran",
+      "year": "2017",
+      "group": "Publications",
+      "journal": "American Economic Journal: Applied Economics, 9(4), 1–29 · Lead article",
+      "links": [
+        [
+          "Published article",
+          "https://www.aeaweb.org/articles?id=10.1257/app.20130472"
+        ],
+        [
+          "Paper",
+          "files/mandarins.pdf"
+        ],
+        [
+          "Paper & appendix",
+          "files/mandarins-appendix.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "Political economy · Development",
+      "abstract": "We study patronage politics in authoritarian Vietnam, using an exhaustive panel of ranking officials from 2000 to 2010 to estimate their promotions’ impact on infrastructure in their hometowns of patrilineal ancestry. Native officials’ promotions lead to a broad range of hometown infrastructure improvement. Hometown favoritism is pervasive across all ranks, even among officials without budget authority, except among elected legislators. Favors are narrowly targeted toward small communes that have no political power, and are strengthened with bad local governance and strong local family values. The evidence suggests a likely motive of social preferences for hometown.",
+      "media": []
+    },
+    {
+      "id": "isolated-capitals",
+      "title": "Isolated Capital Cities, Accountability, and Corruption: Evidence from US States",
+      "authors": "Filipe R. Campante",
+      "year": "2014",
+      "group": "Publications",
+      "journal": "American Economic Review, 104(8), 2456–2481",
+      "links": [
+        [
+          "Published article",
+          "https://www.aeaweb.org/articles?id=10.1257/aer.104.8.2456"
+        ],
+        [
+          "Paper",
+          "files/isolated-capitals.pdf"
+        ],
+        [
+          "NBER",
+          "https://www.nber.org/papers/w19027"
+        ]
+      ],
+      "summary": "",
+      "topic": "Political economy · Accountability",
+      "abstract": "We show that isolated capital cities are robustly associated with greater levels of corruption across US states, in line with the view that this isolation reduces accountability. We then provide direct evidence that the spatial distribution of population relative to the capital affects different accountability mechanisms: newspapers cover state politics more when readers are closer to the capital, voters who live far from the capital are less knowledgeable and interested in state politics, and they turn out less in state elections. We also find that isolated capitals are associated with more money in state-level campaigns, and worse public good provision.",
+      "media": [
+        [
+          "New York Times",
+          "http://cityroom.blogs.nytimes.com/2012/05/31/study-ties-albanys-distance-from-voters-to-its-corruption/"
+        ],
+        [
+          "New York Times (additional coverage)",
+          "http://www.nytimes.com/2014/09/10/opinion/moving-argentinas-capital-from-buenos-aires-could-make-things-worse.html?_r=1"
+        ],
+        [
+          "LA Times",
+          "http://articles.latimes.com/2012/may/23/news/la-pn-study-shows-isolation-may-lead-to-corrupt-state-capitals-20120522"
+        ],
+        [
+          "Washington Post (Wonkblog)",
+          "http://www.washingtonpost.com/blogs/wonkblog/wp/2013/05/16/why-are-some-capital-cities-more-corrupt-blame-geography/"
+        ],
+        [
+          "NPR",
+          "http://m.npr.org/news/U.S./153596809"
+        ],
+        [
+          "NPR (additional coverage)",
+          "http://www.npr.org/templates/story/story.php?storyId=206884484"
+        ],
+        [
+          "NY Daily News",
+          "http://www.nydailynews.com/blogs/dailypolitics/2012/05/does-state-capital-isolation-boost-corruption"
+        ],
+        [
+          "American Prospect",
+          "http://prospect.org/article/far-state-capitals-are-more-corrupt"
+        ],
+        [
+          "Foreign Policy",
+          "http://ideas.foreignpolicy.com/posts/2013/05/13/naypyidaw_on_hudson_us_states_with_isolated_capitals_are_more_corrupt"
+        ],
+        [
+          "Marginal Revolution",
+          "http://marginalrevolution.com/marginalrevolution/2012/08/are-isolated-capital-cities-worse.html"
+        ],
+        [
+          "Monkey Cage",
+          "http://themonkeycage.org/blog/2012/05/18/isolated-state-capitals-are-more-corrupt/"
+        ],
+        [
+          "Boston Globe",
+          "http://www.bostonglobe.com/ideas/2013/05/25/marijuana-shield-from-rejection/rD7PpgEwMlmTYhtLIaQtSO/story.html"
+        ],
+        [
+          "Boston Globe (additional coverage)",
+          "http://www.bostonglobe.com/metro/2015/03/26/what-springfield-were-state-capital/gqcajFAkn5XwgVVTnsYsQN/story.html"
+        ],
+        [
+          "Atlantic Cities",
+          "http://www.theatlanticcities.com/politics/2013/05/how-geography-influences-political-corruption/5642/"
+        ],
+        [
+          "Tampa Tribune",
+          "http://tbo.com/news/politics/study-isolated-capitals-open-to-corruption-b82495981z1"
+        ],
+        [
+          "Tampa Bay Times",
+          "http://www.tampabay.com/opinion/columns/ruth-tallahassee-breeding-ground-for-corruption/2192756"
+        ],
+        [
+          "Tampa Bay Times (additional coverage)",
+          "http://www.tampabay.com/news/politics/stateroundup/tallahassee-no-longer-fits-as-floridas-capital/2192263"
+        ],
+        [
+          "Tampa Bay Times (additional coverage)",
+          "http://www.tampabay.com/blogs/the-buzz-florida-politics/time-to-move-floridas-capital-to-the-i-4-corridor/2191962"
+        ],
+        [
+          "Tallahassee Democrat",
+          "http://www.tallahassee.com/story/opinion/columnists/cotterell/2014/08/13/bill-cotterell-move-capital-fight-corruption/14023825/"
+        ],
+        [
+          "State Journal-Register",
+          "http://www.sj-r.com/article/20120610/News/306109970/?Start=1"
+        ],
+        [
+          "U-T San Diego",
+          "http://www.utsandiego.com/news/2013/may/31/study-remote-capitals-corrupt-sacramento/"
+        ],
+        [
+          "PA Independent",
+          "http://paindependent.com/2013/08/what-makes-a-capital-city-corrupt-location-location-location/"
+        ],
+        [
+          "Pittsburgh Tribune Review",
+          "http://triblive.com/state/pennsylvania/4506776-74/corruption-capital-state#axzz3CY7MW6Rg"
+        ],
+        [
+          "Keystone Crossroads (PA)",
+          "http://crossroads.newsworks.org/keystone-crossroads/item/93504-ideas-worth-stealing-move-pennsylvanias-capital-out-of-harrisburg-and-back-to-philadelphia-or-to-pittsburgh"
+        ],
+        [
+          "New York Village Voice",
+          "http://blogs.villagevoice.com/runninscared/2012/06/albany_is_corrupt_duh.php"
+        ],
+        [
+          "Madville Times South Dakota",
+          "http://madvilletimes.com/2012/05/isolated-capital-cities-breed-government-corruption-welcome-to-pierre/"
+        ],
+        [
+          "Saint Louis Post-Dispatch",
+          "http://www.stltoday.com/news/local/columns/pat-gauen/illinois-corruption-explained-the-capital-is-too-far-from-chicago/article_c38d21b7-0134-5124-b56f-3bc99a60c327.html"
+        ],
+        [
+          "The Rochesterian",
+          "http://therochesterian.com/2012/05/19/study-albanyisolatedcorrupt/"
+        ],
+        [
+          "Hartford Courant",
+          "http://courantblogs.com/investigative-reporting/so-thats-why-illinois-is-more-corrupt-than-colorado/"
+        ],
+        [
+          "Nevada Public Radio",
+          "http://www.knpr.org/son/archive/detail2.cfm?SegmentID=10098&ProgramID=2795"
+        ],
+        [
+          "Charlotte NC's NPR",
+          "http://wfae.org/post/state-capitals-and-corruption-matchmaking"
+        ],
+        [
+          "Politicus USA",
+          "http://www.politicususa.com/2013/05/15/cats-away-state-government-plays.html"
+        ]
+      ]
+    },
+    {
+      "id": "friends",
+      "title": "What Do We Expect From Our Friends?",
+      "authors": "Stephen Leider, Markus Mobius, and Tanya Rosenblat",
+      "year": "2010",
+      "group": "Publications",
+      "journal": "Journal of the European Economic Association, 8(1), 120–138",
+      "links": [
+        [
+          "Published article",
+          "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1542-4774.2010.tb00497.x"
+        ],
+        [
+          "Working paper",
+          "files/network-beliefs.pdf"
+        ],
+        [
+          "NBER",
+          "https://www.nber.org/papers/w13135"
+        ]
+      ],
+      "summary": "",
+      "topic": "Social networks",
+      "abstract": "We conduct a field experiment in a large real-world social network to examine how subjects expect to be treated by their friends and by strangers who make allocation decisions in modified dictator games. While recipients’ beliefs accurately account for the extent to which friends will choose more generous allocations than strangers (i.e. directed altruism), recipients are not able to anticipate individual differences in the baseline altruism of allocators (measured by giving to an unnamed recipient, which is predictive of generosity towards named recipients). Recipients who are direct friends with the allocator, or even recipients with many common friends, are no more accurate in recognizing intrinsically altruistic allocators. Recipient beliefs are significantly less accurate than the predictions of an econometrician who knows the allocator’s demographic characteristics and social distance, suggesting recipients do not have information on unobservable characteristics of the allocator.",
+      "media": []
+    },
+    {
+      "id": "altruism",
+      "title": "Directed Altruism and Enforced Reciprocity in Social Networks",
+      "authors": "Stephen Leider, Markus Mobius, and Tanya Rosenblat",
+      "year": "2009",
+      "group": "Publications",
+      "journal": "Quarterly Journal of Economics, 124(4), 1815–1851",
+      "links": [
+        [
+          "Published article",
+          "https://academic.oup.com/qje/article/124/4/1815/1917230"
+        ],
+        [
+          "Paper",
+          "files/networks-reciprocity.pdf"
+        ],
+        [
+          "NBER",
+          "https://www.nber.org/papers/w13135"
+        ]
+      ],
+      "summary": "",
+      "topic": "Social networks",
+      "abstract": "We conducted online field experiments in large real-world social networks in order to decompose prosocial giving into three components: (1) baseline altruism toward randomly selected strangers, (2) directed altruism that favors friends over random strangers, and (3) giving motivated by the prospect of future interaction. Directed altruism increases giving to friends by 52% relative to random strangers, whereas future interaction effects increase giving by an additional 24% when giving is socially efficient. This finding suggests that future interaction affects giving through a repeated game mechanism where agents can be rewarded for granting efficiency-enhancing favors. We also find that subjects with higher baseline altruism have friends with higher baseline altruism.",
+      "media": []
+    },
+    {
+      "id": "instability",
+      "title": "Instability and the Incentives for Corruption",
+      "authors": "Filipe R. Campante and Davin Chor",
+      "year": "2009",
+      "group": "Publications",
+      "journal": "Economics & Politics, 21(1), 42–92",
+      "links": [
+        [
+          "Published article",
+          "https://doi.org/10.1111/j.1468-0343.2008.00335.x"
+        ],
+        [
+          "Working paper",
+          "files/instability-corruption.pdf"
+        ],
+        [
+          "Appendix",
+          "files/instability-appendix.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "Political economy",
+      "abstract": "We investigate the relationship between corruption and political stability, from both theoretical and empirical perspectives. We propose a model of incumbent behavior that features the interplay of two effects: A horizon effect, whereby greater instability leads the incumbent to embezzle more during his short window of opportunity; and a demand effect, by which the private sector is more willing to bribe stable incumbents. The horizon effect dominates at low levels of stability, since firms are unwilling to pay high bribes and unstable incumbents have strong incentives to embezzle, whereas the demand effect gains salience in more stable regimes. Together, these two effects generate a nonmonotonic, U-shaped relationship between total corruption and stability. On the empirical side, we find a robust U-shaped pattern between country indices of corruption perception and various measures of incumbent stability, including historically-observed average tenures of chief executives and governing parties: Regimes that are very stable or very unstable display higher levels of corruption when compared to those in an intermediate range of stability. These results suggest that minimizing corruption may require an electoral system that features some reelection incentives, but with an eventual term limit.",
+      "media": []
+    },
+    {
+      "id": "commerce",
+      "title": "Communities of Commerce: The Legacy of Chinese Immigration on Java",
+      "authors": "Sebastian Ellingsen and Gedeon Lim",
+      "year": "2026",
+      "group": "Working papers",
+      "journal": "",
+      "links": [
+        [
+          "Paper · June 2026",
+          "files/communities-commerce.pdf"
+        ],
+        [
+          "CEPR working paper",
+          "https://cepr.org/publications/dp21831"
+        ]
+      ],
+      "summary": "",
+      "topic": "Economic history · Development",
+      "abstract": "This paper studies the long-run impacts of diasporas on local economic development. We do so in the context of one of the most economically influential diasporas: the ethnic Chinese in Southeast Asia. Our instrumental variables strategy exploits 15th-century landing sites on Java that shaped subsequent Chinese settlement but lost maritime access due to 17th-century silting. We find that a 1p.p. higher Chinese share in 1930 leads to 9.4% higher household consumption and 26% higher population today. These effects attenuate sharply during the 1997-1998 crisis, then recover. We find strong effects on firm sales driven by improved financing through local private networks but not through exports. We provide suggestive evidence for the key role of historical ethnic-trading networks within Java. Our findings suggest that despite their small size, ethnic minorities with durable complementarities can play an out-sized, positive role in local economic development.",
+      "media": []
+    },
+    {
+      "id": "power",
+      "title": "Power, Scrutiny, and Congressmen’s Favoritism for Friends’ Firms",
+      "authors": "Yen-Teik Lee, Bang D. Nguyen, and Kieu-Trang Nguyen",
+      "year": "2026",
+      "group": "Working papers",
+      "journal": "",
+      "links": [
+        [
+          "Working paper · October 2023",
+          "files/power-scrutiny-2023.pdf"
+        ],
+        [
+          "CEPR",
+          "https://cepr.org/publications/dp15141"
+        ]
+      ],
+      "summary": "",
+      "topic": "Political economy · Corporate governance",
+      "abstract": "Does higher office always lead to more favoritism? We argue that firms may lose their benefit from a connected politician’s ascent to higher office, if it entails stricter scrutiny that may reduce favoritism. Around close Congress elections, we find RDD-based evidence of this adverse effect that a politician’s win reduces his former classmates’ firms’ stock value by 3.2% after a week. Exploiting the entry of Craigslist across the U.S., we find that state-level scrutiny drives this effect. It further varies with politicians’ power, firm size and governance, and connection strength, and diminishes as a politician’s career concern fades over time.",
+      "media": [
+        [
+          "Kellogg Insight",
+          "https://insight.kellogg.northwestern.edu/article/powerful-politicians-corporate-friends"
+        ]
+      ]
+    },
+    {
+      "id": "handcuffing",
+      "title": "Handcuffing the Grabbing Hand: Evidence from China’s Anticorruption Campaign",
+      "authors": "Jingyuan Guo, Jonathan Norris, and Fei Xu",
+      "year": "2026",
+      "group": "Working papers",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "Political economy · Corporate governance",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "astrology",
+      "title": "Astrology and Matrimony: Social Reinforcement of Religious Beliefs on Marriage Matching in Vietnam",
+      "authors": "Edoardo Ciscato and Kieu-Trang Nguyen",
+      "year": "2026",
+      "group": "Working papers",
+      "journal": "",
+      "links": [
+        [
+          "Working paper · September 2026",
+          "files/astrology-matrimony.pdf"
+        ],
+        [
+          "CEPR working paper",
+          "https://cepr.org/publications/dp21080"
+        ]
+      ],
+      "summary": "",
+      "topic": "Culture · Development",
+      "abstract": "This paper demonstrates the prevalence, pervasiveness, persistence, and resilience of a system of non-Big God religious beliefs, in absence of religious organizations and moralizing prescriptions, thanks to a self-fulfilling mechanism based on social insurance. We focus on the Vietnamese's beliefs in marriage fortune predictions by the Taoist astrological system Tử Vi. First, we estimate a structural model of assortative marriage matching and show that such beliefs' importance in marriage formation amounts to 6.5% of that of the entire age and education profile. Second, we estimate the effect of auspiciousness on couples' outcomes while controlling for selection into marriage using the structural model's predictions. Auspicious couples receive 11% more social transfers from their extended family, and up to 28% under hardship, because they are believed to be more harmonious and lucky. They further enjoy more consumption, income, and other welfare measures. We link the system's long-term persistence and resilience to its potential role as a commitment device between families.",
+      "media": [
+        [
+          "Le Monde",
+          "https://www.lemonde.fr/idees/article/2024/09/25/l-astrologie-est-elle-une-simple-frivolite-ou-sert-elle-aussi-un-role-economique_6333194_3232.html"
+        ]
+      ]
+    },
+    {
+      "id": "gender",
+      "title": "The Cultural Origin of Gender Gaps in Pay and Mobility: Evidence from Immigrants and Firms in Canada",
+      "authors": "Jan Bena, Ha Diep-Nguyen, Kieu-Trang Nguyen, and Iris Wang",
+      "year": "2025",
+      "group": "Working papers",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "Culture · Gender · Firms",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "state-capacity",
+      "title": "State Capacity and Unequal Public Good Provision: Evidence from District Splitting in India and Indonesia",
+      "authors": "Samuel Bazzi, Filipe Campante, Radhika Goyal, Matt Gudgeon, and Karthik Muralidharan",
+      "year": "2024",
+      "group": "Working papers",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "Political economy · Development",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "consumption",
+      "title": "Politically Polarized Consumption",
+      "authors": "Joao Granja, Sara Moreira, and Kieu-Trang Nguyen",
+      "year": "2024",
+      "group": "Working papers",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "Political economy · Firms",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "leadership",
+      "title": "Who Wants to Be a Leader? Gender, Plans, and Politics",
+      "authors": "Yann Algan and Ghazala Azmat",
+      "year": "2023",
+      "group": "Working papers",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "Political economy · Gender",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "emperors",
+      "title": "Emperors Without Scepters: Early Colonial Leaders’ Personality and Civil Conflicts",
+      "authors": "Sacha Dray, Elise Huillery, and Jean-Louis Keene",
+      "year": "2020",
+      "group": "Working papers",
+      "journal": "",
+      "links": [
+        [
+          "Working paper · 2021",
+          "files/emperors.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "Economic history · Conflict",
+      "abstract": "We investigate the role of colonial leaders in shaping contemporary civil conflicts in former French colonies in Western Africa. We argue that the earliest leaders of the colonial era made key decisions in building local government that shaped local perceptions of, and interactions with, the state that led to variation in the local populations’ hostility towards the colonial government. Using the arguably arbitrary assignment of early colonial district leaders, we show that the personality of the first district leaders affected colonial hostility, and that such hostility has led to more modern civil conflicts.",
+      "media": []
+    },
+    {
+      "id": "directors",
+      "title": "Directors as Connectors: The Impact of the External Networks of Directors on Firms",
+      "authors": "Yen-Teik Lee and Bang D. Nguyen",
+      "year": "2019",
+      "group": "Working papers",
+      "journal": "",
+      "links": [
+        [
+          "CEPR working paper",
+          "https://cepr.org/publications/dp10526"
+        ]
+      ],
+      "summary": "",
+      "topic": "Social networks · Corporate governance",
+      "abstract": "Using the regression discontinuity design of close gubernatorial elections in the U.S., we identify a significant and positive impact of the social networks of corporate directors and politicians on firm value. Firms connected to elected governors increase their value by 3.89%. Political connections are more valuable for firms connected to winning challengers, for smaller and financially dependent firms, in more corrupt states, in states of connected firms’ headquarters and operations, and in closer, smaller, and active networks. Post-election, firms connected to the winner receive significantly more state procurement contracts and invest more than do firms connected to the loser.",
+      "media": [
+        [
+          "The Economist",
+          "http://www.economist.com/blogs/democracyinamerica/2016/04/elections-and-business"
+        ]
+      ]
+    },
+    {
+      "id": "spatial",
+      "title": "A Centered Index of Spatial Concentration: Expected Influence Approach and Application to Population and Capital Cities",
+      "authors": "Filipe R. Campante",
+      "year": "",
+      "group": "Earlier papers",
+      "journal": "",
+      "links": [
+        [
+          "Working paper",
+          "files/spatial-concentration.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "Political economy · Geography",
+      "abstract": "We construct a general axiomatic approach to measuring spatial concentration around a center or capital point of interest, a concept with wide applicability from urban economics, economic geography and trade, to political economy and industrial organization. By analogy with expected utility theory, we propose a basic axiom of independence (subgroup consistency) and continuity for a concentration order that ranks any two distributions relative to the capital point. We show that this axiom implies an expected influence representation of that order, conceptualizing concentration as an aggregation of the expected influence exerted by the capital on all points in the relevant space (or vice-versa). We then propose two axioms (monotonicity and rank invariance) and prove that they imply that the associated influence function must be a decreasing isoelastic function of the distance to the capital. We apply our index to measure the concentration of population around capital cities across countries and US states, and also in US metropolitan areas. We show its advantages over alternative measures, and explore its correlations with many economic and political variables of interest.",
+      "media": []
+    },
+    {
+      "id": "bribes",
+      "title": "Do People Pay Higher Bribes for Urgent Services? Evidence from Informal Payments to Doctors in Vietnam",
+      "authors": "Trang Van Nguyen and Anh N. Tran",
+      "year": "",
+      "group": "Earlier papers",
+      "journal": "",
+      "links": [
+        [
+          "Paper on original site",
+          "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxxYXF1b2Nhbmhkb3xneDo1ZjJiYzNiNzJjMzI1MmVm"
+        ]
+      ],
+      "summary": "",
+      "topic": "Development · Corruption",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "clans",
+      "title": "Clans of Compatriots: Collusion and Competition in an Autocracy",
+      "authors": "Kieu-Trang Nguyen and Minh Trinh",
+      "year": "",
+      "group": "Work in progress",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "trade",
+      "title": "Corruption, Delays, and the Pattern of Trade",
+      "authors": "Davin Chor and Karine Serfaty",
+      "year": "",
+      "group": "Work in progress",
+      "journal": "",
+      "links": [
+        [
+          "Earlier draft",
+          "files/corruption-trade.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "",
+      "abstract": "We argue that corruption deters international trade by causing delays in exporting and importing, both at customs and in other required administrative procedures. We study three manifestations of corruption as a barrier to trade. The corruption effect is both significant and economically sizeable. We first show the negative relationship between the exporters and importers levels of corruption and trade volumes at the country level in a gravity framework. This country-level effect implies that a standard deviation increase in the exporters corruption level causes a 27% drop in exports. We then show that corruption indeed operates through delays: we establish that this effect stronger in sectors in which goods are more time-sensitive. The magnitude of this interaction effect is large: a standard deviation increase in the exporters corruption level causes a decrease in exports ranging from 7% in the least time-sensitive sector to 42% in the most time-sensitive sector. Finally, we find that corruption also decreases more the probability of positive trade in sectors in which goods are more time-sensitive. We use unpredictability of sales as our measure of time-sensitivity. Our results are robust both to controlling for a variety of alternative explanations and to instrumenting corruption to alleviate concerns of endogeneity.",
+      "media": []
+    },
+    {
+      "id": "gold",
+      "title": "Charity Begins at Home: Why Did Britain Resume the Gold Standard after the French Wars?",
+      "authors": "Pamfili Antipa and Walker Hanlon",
+      "year": "",
+      "group": "Work in progress",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "health",
+      "title": "Distance to Capital Cities, Governance and Access to Health Care in Sub-Saharan Africa",
+      "authors": "Jean-Louis Keene",
+      "year": "",
+      "group": "Work in progress",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "",
+      "abstract": "",
+      "media": []
+    },
+    {
+      "id": "inequality",
+      "title": "Inequality, Redistribution and Population",
+      "authors": "Filipe R. Campante",
+      "year": "",
+      "group": "Work in progress",
+      "journal": "",
+      "links": [
+        [
+          "Earlier draft",
+          "files/inequality-population.pdf"
+        ]
+      ],
+      "summary": "",
+      "topic": "",
+      "abstract": "We document a negative relationship between population size and inequality in the cross-country data. We propose an explanation built on the existence of a size effect in the political economy of redistribution, particularly in the presence of different channels of popular request for redistribution, e.g. “institutional” channels and “revolutions”. Based on the assumption that the threat of revolution is directly related to the number of people that may attempt to revolt, the theory predicts that the stylized fact initially uncovered by the paper can be refined as follows: there is a negative relationship between population size, and its geographical concentration, and post-tax inequality in non-democracies. We subject these predictions to extensive empirical scrutiny in a cross-country context, and the data robustly confirm these patterns of inequality, population, and the interaction with democracy.",
+      "media": []
+    },
+    {
+      "id": "sugar",
+      "title": "Sugar and Spice and Everything Nice: What Are Good Directors Made Of?",
+      "authors": "Bang D. Nguyen and P. Raghavendra Rau",
+      "year": "",
+      "group": "Work in progress",
+      "journal": "",
+      "links": [],
+      "summary": "",
+      "topic": "",
+      "abstract": "",
+      "media": []
+    }
+  ],
+  "advising": [
+    [
+      "Ravisha Wellappuli",
+      "University of Melbourne",
+      "Current PhD",
+      ""
+    ],
+    [
+      "Zibo Jin",
+      "Monash University",
+      "Current PhD",
+      ""
+    ],
+    [
+      "Eric Tong",
+      "Monash University",
+      "Current PhD",
+      ""
+    ],
+    [
+      "Khanh-Linh Tran",
+      "Monash University",
+      "Current PhD",
+      ""
+    ],
+    [
+      "Jiusheng Zhu",
+      "Monash University",
+      "Current PhD",
+      ""
+    ],
+    [
+      "Fei Xu",
+      "Sciences Po",
+      "Postdoctoral supervision",
+      ""
+    ],
+    [
+      "Van-Anh Tran",
+      "Monash University",
+      "Doctoral supervision",
+      "UEH, Ho Chi Minh City"
+    ],
+    [
+      "Nguyen Dinh Tuan Vuong",
+      "University of Wisconsin–Madison",
+      "Doctoral supervision",
+      "Tsukuba University"
+    ],
+    [
+      "Jean-Louis Keene",
+      "Sciences Po",
+      "Doctoral supervision",
+      "EBRD"
+    ],
+    [
+      "Nicolò Dalvit",
+      "Sciences Po",
+      "Doctoral supervision",
+      "World Bank"
+    ],
+    [
+      "Quentin Lippmann",
+      "Paris School of Economics",
+      "Doctoral jury/mentor/reference",
+      ""
+    ],
+    [
+      "Edoardo Ciscato",
+      "Sciences Po",
+      "Doctoral jury/mentor/reference",
+      ""
+    ],
+    [
+      "Valeria Rueda",
+      "Sciences Po",
+      "Doctoral supervision",
+      "University of Nottingham"
+    ],
+    [
+      "Léa Toulemon",
+      "Sciences Po",
+      "Doctoral jury/mentor/reference",
+      ""
+    ],
+    [
+      "Alexis Le Chapelain",
+      "Sciences Po",
+      "Doctoral supervision",
+      ""
+    ],
+    [
+      "Freddy Chua",
+      "Singapore Management University",
+      "Doctoral supervision",
+      ""
+    ],
+    [
+      "Lee Yen Teik",
+      "Singapore Management University",
+      "Doctoral supervision",
+      ""
+    ],
+    [
+      "Dilan Olcer",
+      "Sciences Po",
+      "Doctoral jury/mentor/reference",
+      ""
+    ],
+    [
+      "Sarra Ben Yamed",
+      "Sciences Po",
+      "Doctoral jury/mentor/reference",
+      ""
+    ],
+    [
+      "Ng Wee Seng",
+      "Singapore Management University",
+      "Doctoral jury/mentor/reference",
+      ""
+    ],
+    [
+      "Gürcan Gülersoy",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Shashwat Koirala",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Nikhitha Mathew",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Bernhard Noebauer",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Pierre Coster",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Fabio Palacio",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Sacha Dray",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Tim Glinert",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Mariela Szejnfeld Sirkis",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Eivind Breidlid",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Christine Cai",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Lorenzo Uribe",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Cécile Thévenin",
+      "Sciences Po",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Teo Firpo",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Chandrachud Basavaraj",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Claire Bénard",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Etienne Fize",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Bethany Kirkpatrick",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Jean-Baptiste Villain",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Dylan Glover",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Caroline Le Pennec",
+      "Sciences Po",
+      "Master's jury/mentor/reference",
+      ""
+    ],
+    [
+      "Huynh Bao Tan",
+      "Singapore Management University",
+      "Master's supervision",
+      ""
+    ],
+    [
+      "Song Zhicheng",
+      "Singapore Management University",
+      "Master's jury/mentor/reference",
+      ""
+    ]
+  ],
+  "advising_placements": {
+    "Van-Anh Tran": {
+      "year": "2025",
+      "year_note": "Thesis submitted",
+      "placement": "UEH, Ho Chi Minh City",
+      "note": "Lecturer",
+      "sources": [
+        "https://moslehi.me/"
+      ]
+    },
+    "Nguyen Dinh Tuan Vuong": {
+      "year": "2024",
+      "placement": "University of Tsukuba",
+      "note": "Assistant Professor",
+      "sources": [
+        "https://orcid.org/0000-0002-4191-7208"
+      ]
+    },
+    "Jean-Louis Keene": {
+      "year": "2020",
+      "placement": "EBRD",
+      "sources": [
+        "https://ideas.repec.org/p/hal/spmain/tel-04125445.html",
+        "https://uk.linkedin.com/in/jean-louis-keene-5691a35a"
+      ]
+    },
+    "Nicolò Dalvit": {
+      "year": "2020",
+      "placement": "World Bank",
+      "note": "Economist",
+      "sources": [
+        "https://www.sciencespo.fr/department-economics/news/congratulations-our-201920-international-job-market-candidates/"
+      ]
+    },
+    "Valeria Rueda": {
+      "year": "2016",
+      "placement": "University of Oxford, Pembroke College",
+      "note": "Career Development Fellow; subsequently University of Nottingham",
+      "sources": [
+        "https://ocesh.web.ox.ac.uk/people/valeria-rueda"
+      ]
+    },
+    "Dilan Olcer": {
+      "year": "2013",
+      "placement": "Sveriges Riksbank",
+      "note": "Economist",
+      "sources": [
+        "https://www.sciencespo.fr/department-economics/master-and-ph-d-in-economics/the-job-market-jm/previous-academic-placements/",
+        "https://www.imf.org/-/media/files/news/seminars/2017/fiscal-politics-book-launch/fiscal-politics-excerpt.pdf"
+      ]
+    },
+    "Léa Toulemon": {
+      "year": "2016",
+      "placement": "Hospinnomics, Paris School of Economics / AP–HP",
+      "note": "Postdoctoral researcher",
+      "sources": [
+        "https://www.hospinnomics.eu/wp-content/uploads/2018/03/CV_Toulemon_2018.pdf"
+      ]
+    },
+    "Sarra Ben Yamed": {
+      "year": "2013",
+      "display_name": "Sarra Ben Yahmed",
+      "institution": "Aix-Marseille University",
+      "placement": "ZEW – Leibniz Centre for European Economic Research",
+      "sources": [
+        "https://www.zew.de/fileadmin/ZEW-Tool-Dokumente/cv/de/cv_sby_de.pdf"
+      ],
+      "note": "Berlin"
+    },
+    "Alexis Le Chapelain": {
+      "year": "2014",
+      "placement": "Private sector",
+      "sources": [
+        "https://ideas.repec.org/p/hal/spmain/tel-03510563.html",
+        "https://ifs.org.uk/sites/default/files/2022-07/CV%20JMR.pdf"
+      ]
+    },
+    "Quentin Lippmann": {
+      "year": "2019",
+      "placement": "Aix-Marseille School of Economics",
+      "note": "Postdoctoral researcher",
+      "sources": [
+        "https://www.iza.org/wc/cvs/cv_Lippmann.pdf"
+      ]
+    },
+    "Edoardo Ciscato": {
+      "year": "2019",
+      "placement": "KU Leuven",
+      "note": "Assistant Professor",
+      "sources": [
+        "https://hceconomics.uchicago.edu/people/edoardo-ciscato",
+        "https://economics.smu.edu.sg/sites/economics.smu.edu.sg/files/economics/pdf/Seminar/2021/20210414cv.pdf"
+      ]
+    },
+    "Lee Yen Teik": {
+      "year": "2013",
+      "placement": "Shanghai University of Finance and Economics",
+      "sources": [
+        "https://computing.smu.edu.sg/news/2013/may/31/smu-congratulates-its-new-phd-graduates"
+      ],
+      "note": "Assistant Professor of Finance"
+    },
+    "Ng Wee Seng": {
+      "year": "2013",
+      "placement": "National University of Singapore",
+      "note": "Continued an existing instructor appointment",
+      "sources": [
+        "https://business.smu.edu.sg/sites/business.smu.edu.sg/files/business/phdstudents/phdstudentsCV/ng_wee_seng_-_resume_151013_phd.pdf"
+      ]
+    },
+    "Freddy Chua": {
+      "year": "2014",
+      "placement": "Hewlett-Packard Labs, Palo Alto",
+      "note": "Social Computing Group",
+      "sources": [
+        "https://research.smu.edu.sg/news/smu-congratulates-4-phd-information-systems-graduates",
+        "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2023-08/eplim-2023-cv.pdf"
+      ]
+    },
+    "Fei Xu": {
+      "year": "2020",
+      "year_note": "Fellowship ended",
+      "placement": "Umeå University",
+      "note": "Postdoctoral researcher",
+      "sources": [
+        "https://cordis.europa.eu/project/id/793347",
+        "https://sites.google.com/site/feixugracesunshine59/fei-xu"
+      ]
+    }
+  }
+}
