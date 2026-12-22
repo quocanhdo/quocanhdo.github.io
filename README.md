@@ -4,6 +4,10 @@ This is the complete custom HTML version of Quoc-Anh Do’s website, including i
 
 ## Open the website
 
+Public website: [quocanhdo.github.io](https://quocanhdo.github.io/).
+
+Repository: [quocanhdo/quocanhdo.github.io](https://github.com/quocanhdo/quocanhdo.github.io). GitHub Pages publishes the root of the `main` branch over HTTPS. Commits to `main` automatically update the website.
+
 Open `index.html` in a browser. The site is static: it does not need an installation or build step.
 
 For a local web server, run `python3 -m http.server 8765` in this folder and visit http://localhost:8765/.
@@ -17,7 +21,7 @@ For a local web server, run `python3 -m http.server 8765` in this folder and vis
 | `teaching.html` | Teaching |
 | `advising.html` | Advising |
 | `travels.html` | Travel dates and conferences |
-| `cv.html` | CV page and professional affiliations |
+| `cv.html` | CV page, research funding, and professional affiliations |
 | `files/cv.pdf` | Downloadable CV |
 | `styles.css` | Colours, fonts, spacing, and layout |
 | `site.js` | Filters and figure viewer |
@@ -30,6 +34,6 @@ The HTML files are the saved, reviewable website. Edit the rendered page directl
 
 A repository is a project folder on GitHub. A commit is a named saved version. The History view shows earlier versions and allows you to inspect changes.
 
-See [GITHUB-GUIDE.md](GITHUB-GUIDE.md) for the beginner walkthrough, including optional free web hosting through GitHub Pages.
+See [GITHUB-GUIDE.md](GITHUB-GUIDE.md) for the beginner walkthrough, including how to update the live GitHub Pages website.
 
 The site’s text and downloadable research remain the work of their respective authors. Third-party figures and artwork retain their existing attribution.
