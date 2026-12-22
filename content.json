@@ -1068,5 +1068,25 @@
         "https://sites.google.com/site/feixugracesunshine59/fei-xu"
       ]
     }
-  }
+  },
+  "research_funding": [
+    {
+      "id": "LP260100090",
+      "title": "Enhancing Efficiency and Equity of Australia’s Retirement Income System",
+      "funder": "Australian Research Council",
+      "scheme": "Linkage Projects",
+      "award_year": 2026,
+      "arc_funding_aud": 277457,
+      "duration_years": 3,
+      "role": "Chief Investigator",
+      "co_investigators": [
+        "Ha Vu",
+        "Kieu-Trang Nguyen",
+        "Cain Polidano"
+      ],
+      "administering_organisation": "Deakin University",
+      "partner_organisation": "Super Members Council of Australia",
+      "announcement_url": "https://rms.arc.gov.au/RMS/Report/Download/Report/1b0c8b2e-7bb0-4f2d-8f52-ad207cfbb41d/296"
+    }
+  ]
 }
